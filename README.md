@@ -10,6 +10,8 @@ The six ad boats and the five blow-up ads on the water get furry ads for made-up
 - **No game files change.** Take the mod out and the old ads are back.
 - **Every sign has its artist's name on it.** The whole list, with links, is in [BILLBOARD_CREDITS.md](BILLBOARD_CREDITS.md).
 
+**Want all 261?** The full set has filthier slogans and lives on GitGud, for adults only: [KnotStar Billboards, the 18+ version](https://gitgud.io/BredInViceCity/KnotStar-Billboards).
+
 **Beta.** The billboards work in the real game on our test PC. The script that puts them in is new in this version, and has only been tested outside the game.
 
 Tested on VODKA 0.9.1. We plan to focus on [Vodka Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued) from here on, but haven't tested this mod there yet.
