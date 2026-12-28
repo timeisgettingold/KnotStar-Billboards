@@ -1,0 +1,13 @@
+# store, texture, layout
+data/ttdb/props/ttdb_props_2_3.ttpf e14b4a2210ec1cde boat
+data/ttdb/props/ttdb_props_3_3.ttpf 4423898c79f1b47b boat
+data/ttdb/props/ttdb_props_2_3.ttpf 683bdb588343c22e boat
+data/ttdb/props/ttdb_props_1_3.ttpf f1c8c82bfaf7d075 boat
+data/ttdb/props/ttdb_props_3_3.ttpf 606c96583d1cba5f boat
+data/ttdb/props/ttdb_props_2_3.ttpf a2579958fb7a1206 boat
+data/ttdb/props/ttdb_props_0_3.ttpf 54c76dbb2465731c boat-far
+data/ttdb/props/ttdb_props_3_3.ttpf 5b56cfb07329099f blowup
+data/ttdb/props/ttdb_props_0_3.ttpf 031f85915cc41c84 blowup
+data/ttdb/props/ttdb_props_2_3.ttpf bb14f8b697fa75b6 blowup
+data/ttdb/props/ttdb_props_1_3.ttpf f91bb1b67024a2f5 blowup
+data/ttdb/props/ttdb_props_1_3.ttpf 7d320b619ccd7dd9 blowup
