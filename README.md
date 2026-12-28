@@ -10,7 +10,7 @@ The six ad boats and the five blow-up ads on the water get furry ads for made-up
 - **No game files change.** Take the mod out and the old ads are back.
 - **Every sign has its artist's name on it.** The whole list, with links, is in [BILLBOARD_CREDITS.md](BILLBOARD_CREDITS.md).
 
-**Want all 261?** The full set has filthier slogans and lives on GitGud, for adults only: [KnotStar Billboards, the 18+ version](https://gitgud.io/BredInViceCity/KnotStar-Billboards).
+**Want all 261?** The full set has filthier slogans and lives on GitGud. 18+ only: [KnotStar Billboards on GitGud](https://gitgud.io/BredInViceCity/KnotStar-Billboards).
 
 **Beta.** The billboards work in the real game on our test PC. The script that puts them in is new in this version, and has only been tested outside the game.
 
@@ -18,7 +18,7 @@ Tested on VODKA 0.9.1. We plan to focus on [Vodka Continued](https://git.gtahub.
 
 ## Get it going
 
-1. Put [ViceHook](https://github.com/0x000NULL/vicehook/releases) 0.31.0 or newer in your game. Story mode only.
+1. Put [ViceHook](https://github.com/0x000NULL/vicehook/releases) 0.31.0 or newer in your game.
 2. Download `knotstar-billboards-clean-1.0.0.zip` from the Releases page.
 3. Close the game. Unzip it next to your `mods` folder, the one with `ViceHook.dll` in it, so the two `mods` folders become one.
 4. Open `mods\knotstar-magazines` and double-click **Put the billboards in**.
