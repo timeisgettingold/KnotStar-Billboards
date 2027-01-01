@@ -14,7 +14,7 @@ The six ad boats and the five blow-up ads on the water get furry ads for made-up
 
 **Beta.** The billboards work in the real game on our test PC. The script that puts them in is new in this version, and has only been tested outside the game.
 
-Tested on VODKA 0.9.1. We plan to focus on [Vodka Continued](https://codefloe.com/ClemEsBot1/vodka-continued) from here on, but haven't tested this mod there yet.
+Tested on VODKA 0.9.1. We plan to focus on Vodka Continued from here on, but haven't tested this mod there yet.
 
 ## Get it going
 
